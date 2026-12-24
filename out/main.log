@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.10.23)  23 OCT 2026 08:37
+This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.10.23)  24 DEC 2026 15:23
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -703,11 +703,9 @@ File: datetime2-portuges.ldf 2018/08/21 v1.1
 Package: ifluatex 2019/10/25 v1.5 ifluatex legacy package. Use iftex instead.
 ) (d:/Programas/texlive/2026/texmf-dist/tex/latex/datetime2-portuges/datetime2-portuges-utf8.ldf
 File: datetime2-portuges-utf8.ldf 2018/08/21 v1.1
-))) (./config/infos.tex) (./config/comandos.tex) (out/main.aux (d:/Programas/texlive/2026/texmf-dist/tex/generic/babel/locale/invalid/babel-brazil.tex)
-Package babel Info: Importing data for 'brazil'
-(babel)             from babel-pt-BR.ini. Reported on input line 9.
-Package babel Info: Hyphen rules for 'brazil' set to \l@portuguese
-(babel)             (\language73). Reported on input line 9.
+))) (./config/infos.tex) (./config/comandos.tex) (out/main.aux
+Package babel Info: 'brazilian' activates 'portuges' shorthands.
+(babel)             Reported on input line 9.
 )
 \openout1 = `main.aux'.
 
@@ -731,8 +729,6 @@ LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 8.
 LaTeX Font Info:    ... okay on input line 8.
 LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 8.
 LaTeX Font Info:    ... okay on input line 8.
-Package babel Info: 'brazilian' activates 'portuges' shorthands.
-(babel)             Reported on input line 8.
 
 *geometry* driver: auto-detecting
 *geometry* detected driver: xetex
@@ -1012,10 +1008,10 @@ L3 programming layer <2026-09-09>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 32848 strings out of 467695
- 672508 string characters out of 5419368
- 1114290 words of memory out of 5000000
- 61452 multiletter control sequences out of 15000+600000
+ 32693 strings out of 467695
+ 669253 string characters out of 5419368
+ 1100908 words of memory out of 5000000
+ 61301 multiletter control sequences out of 15000+600000
  636813 words of font info for 100 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
  97i,10n,103p,480b,805s stack positions out of 10000i,1000n,20000p,200000b,200000s
